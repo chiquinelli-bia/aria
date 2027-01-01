@@ -1,3 +1,6 @@
 ﻿.env
 __pycache__/
 *.pyc
+dev-notes.md
+payload_*.json
+aria-cloudrun-runtime/payload_*.json
